@@ -130,11 +130,11 @@ static class VersionTasks
                 "run",
                 "dotnet-gitversion",
                 "--",
-                "/output",
+                "--output",
                 "json",
-                "/config",
+                "--config",
                 configFile.FullPath,
-                "/nofetch"
+                "--no-fetch"
             );
             using var document = JsonDocument.Parse(output);
             return document.RootElement.Clone();
