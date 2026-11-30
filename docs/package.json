@@ -10,7 +10,7 @@
     "typecheck": "tsc"
   },
   "devDependencies": {
-    "@types/node": "^24.13.6",
+    "@types/node": "^24.19.4",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vitepress": "^2.0.0-alpha.21",
     "vitepress-plugin-mermaid-diagram": "^0.3.2"
